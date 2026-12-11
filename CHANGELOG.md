@@ -1,3 +1,8 @@
+26.12.59 (170) 🏗️ 2026-12-11  
+Windows WinUI: update components  
+macOS: adopt Golden Gate design  
+Fix other issues  
+
 26.11.58 (169) 🐿️ 2026-11-19  
 Windows WinUI: update components  
 macOS: adopt Golden Gate design  

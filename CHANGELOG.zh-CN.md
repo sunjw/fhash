@@ -1,3 +1,8 @@
+26.12.59 (170) 🏗️ 2026-12-11  
+Windows WinUI: 更新组件  
+macOS: 适配 Golden Gate 设计  
+修复其它问题  
+
 26.11.58 (169) 🐿️ 2026-11-19  
 Windows WinUI: 更新组件  
 macOS: 适配 Golden Gate 设计  
