@@ -773,7 +773,7 @@ namespace FilesHashWUI
             }
             else if (cursorOutScrollHeightOffY > scrollViewHeight)
             {
-                // Y outside right
+                // Y outside bottom
                 cursorOutScrollHeightOffY = cursorOutScrollHeightOffY - scrollViewHeight;
             }
 
