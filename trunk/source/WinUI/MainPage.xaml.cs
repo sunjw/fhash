@@ -747,8 +747,10 @@ namespace FilesHashWUI
             Windows.Foundation.Point pointScrollView = transformScrollView.TransformPoint(new(0, 0));
 
             // cursor offset relative to ScrollView
-            double cursorRelateScrollOffX = pointCursor.X - pointScrollView.X - (scrollViewerWrapper.Margin.Left * scale);
-            double cursorRelateScrollOffY = pointCursor.Y - pointScrollView.Y - (scrollViewerWrapper.Margin.Top * scale);
+            // double cursorRelateScrollOffX = pointCursor.X - pointScrollView.X - (scrollViewerWrapper.Margin.Left * scale); // wrong scale?
+            // double cursorRelateScrollOffY = pointCursor.Y - pointScrollView.Y - (scrollViewerWrapper.Margin.Top * scale); // wrong scale?
+            double cursorRelateScrollOffX = pointCursor.X - pointScrollView.X * scale;
+            double cursorRelateScrollOffY = pointCursor.Y - pointScrollView.Y * scale;
 
             double scrollViewWidth = scrollViewerWrapper.ActualWidth * scale;
             double scrollViewHeight = scrollViewerWrapper.ActualHeight * scale;
@@ -789,8 +791,10 @@ namespace FilesHashWUI
 
             double scrollViewCurOffX = scrollViewerWrapper.HorizontalOffset;
             double scrollViewCurOffY = scrollViewerWrapper.VerticalOffset;
-            double scrollViewNewOffX = scrollViewCurOffX + cursorOutScrollWidthOffX;
-            double scrollViewNewOffY = scrollViewCurOffY + cursorOutScrollHeightOffY;
+            // double scrollViewNewOffX = scrollViewCurOffX + cursorOutScrollWidthOffX; // wrong scale?
+            // double scrollViewNewOffY = scrollViewCurOffY + cursorOutScrollHeightOffY; // wrong scale?
+            double scrollViewNewOffX = scrollViewCurOffX + cursorOutScrollWidthOffX / scale;
+            double scrollViewNewOffY = scrollViewCurOffY + cursorOutScrollHeightOffY / scale;
 
             //strDebug = string.Format("{0:0.00} : {1:0.00}", scrollViewNewOffX, scrollViewNewOffY);
             WinUIHelper.ScrollViewerScrollTo(scrollViewerWrapper, scrollViewNewOffX, scrollViewNewOffY);
