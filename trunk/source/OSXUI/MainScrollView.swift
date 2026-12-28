@@ -55,6 +55,11 @@ import Cocoa
         }
     }
 
+    override func tile() {
+        super.tile()
+        self.updateScrollTopEdgeViewFrame()
+    }
+
     private func setupScrollTopEdgeView(targetView: NSView, height: Int) {
         scrollTopEdgeHeight = CGFloat(height)
 
@@ -81,11 +86,6 @@ import Cocoa
                                          y: isFlipped ? 0 : bounds.height - scrollTopEdgeHeight,
                                          width: bounds.width,
                                          height: scrollTopEdgeHeight)
-    }
-
-    override func tile() {
-        super.tile()
-        self.updateScrollTopEdgeViewFrame()
     }
 
     func updateScrollTopEdgeViewVisible() {
